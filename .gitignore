@@ -1,0 +1,15 @@
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archivos temporales de editores
+*.swp
+*.swo
+*~
+.vscode/*.log
+
+# Variables de entorno o credenciales locales
+.env
+.env.*
+!.env.example
