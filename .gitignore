@@ -9,7 +9,29 @@ Desktop.ini
 *~
 .vscode/*.log
 
-# Variables de entorno o credenciales locales
+# Variables de entorno y credenciales locales
 .env
 .env.*
 !.env.example
+
+# Dependencias y artefactos de compilación (para ./practicas/)
+node_modules/
+dist/
+build/
+out/
+.next/
+.turbo/
+.cache/
+.vite/
+*.tsbuildinfo
+
+# Reportes de pruebas y cobertura
+coverage/
+playwright-report/
+test-results/
+
+# Logs de gestores de paquetes
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
