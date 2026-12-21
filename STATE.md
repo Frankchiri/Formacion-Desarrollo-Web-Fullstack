@@ -51,6 +51,7 @@ flowchart LR
 | ID | Sem. | Curso (enlace directo) | Plataforma | Estado | Avance | Notas / Recursos extra | Fin |
 |---|---|---|---|---|---|---|---|
 | `B1-C1` | S1–S2 | [HTML y CSS desde CERO (2024, `24h 01m`)](https://www.youtube.com/watch?v=ELSm-G201Ls&t=21600s) | Soy Dalto (Gratis) | 🟡 En curso | `06:00:00 / 24:01:02` | Abre en hora 6; saltar `19:31:07–20:09:16` (hosting); no usar `role="slider"` | — |
+| `B1-C1b` | S1–S2 | Suplemento: `<svg>` inline, sprites y accesibilidad (`~1–2 h`) | EDteam / YouTube (Gratis) | ⬜ Pendiente | `0 / 3` | (1) [Mód. 1 gratis EDteam](https://ed.team/cursos/svg) *(clases `1.1–1.7`; no pagar)* · (2) [ManzDev: Sprites SVG](https://www.youtube.com/watch?v=cQIlwKSAyAc) *(bonus: [Better SVG en VS Code](https://www.youtube.com/watch?v=ncSpd8z6vNU))* · (3) [RoadWeb: HTML y ARIA (A11y)](https://www.youtube.com/watch?v=SRBDUv1G1qU) *(aplicar `aria-hidden="true"`, `focusable="false"`, `role="img"`, `<title>` en `T-B1-01`)* | — |
 | `B1-C2` | S1–S2 | [Visual Studio Code: Mejora tu velocidad (`51 lecc.`)](https://cursos.devtalles.com/courses/visual-studio-code) | DevTalles (Gratis) | ⬜ Pendiente | `0 / 51` | Alt. gratis Soy Dalto (`2h 20m`): [YouTube](https://www.youtube.com/watch?v=TbzrOz8HbFM) | — |
 | `B1-C3` | S2 | [TailwindCSS: Para desarrolladores (`51 lecc.`)](https://cursos.devtalles.com/courses/tailwindcss-para-desarrolladores) | DevTalles | ⬜ Pendiente | `0 / 51` | — | — |
 | `B1-C4` | S2 | [Tailwind CSS: Arquitectura y buenas prácticas](https://codely.com/cursos/tailwind-css-arquitectura-y-buenas-practicas-7a1l) | Codely | ⬜ Pendiente | `0%` | — | — |
@@ -78,12 +79,13 @@ flowchart LR
 | `B3-C1` | S9–S12 | [React: de cero a experto en TS (`452 lecc.`)](https://cursos.devtalles.com/courses/react-de-cero) | DevTalles | ⬜ Pendiente | `0 / 452` | 100% TS; *evitar Legacy 520 o v16/17* | — |
 | `B3-C2` | S9–S12 | [TanStack Query: estado asíncrono (`83 lecc.`)](https://cursos.devtalles.com/courses/tanstack-query) | DevTalles (Gratis) | ⬜ Pendiente | `0 / 83` | — | — |
 | `B3-C3` | S9–S12 | [Zustand: Gestor de estado (`78 lecc.`)](https://cursos.devtalles.com/courses/zustand-gestor-de-estado-para-react) | DevTalles | ⬜ Pendiente | `0 / 78` | Extra gratis (Zustand + rutas): [JSCamp Mód. 05](https://www.jscamp.dev/estado-global-y-react-router/introduccion-a-zustand) | — |
-| `B3-C4` | S9–S12 | [Shadcn/ui: Componentes accesibles (`74 lecc.`)](https://cursos.devtalles.com/courses/shadcn-ui) | DevTalles (Gratis) | ⬜ Pendiente | `0 / 74` | Primitivos WAI-ARIA + Tailwind + iconos SVG | — |
+| `B3-C4` | S9–S12 | [Shadcn/ui: Componentes accesibles (`74 lecc.`)](https://cursos.devtalles.com/courses/shadcn-ui) | DevTalles (Gratis) | ⬜ Pendiente | `0 / 74` | Primitivos WAI-ARIA + Tailwind + iconos SVG · Extra gratis: [midulive: SVG → React con SVGR](https://www.youtube.com/watch?v=wVtV8l7FIi0) | — |
 | `B3-C5` | S13 | [Testing: Introducción y buenas prácticas](https://codely.com/cursos/testing-introduccion-y-buenas-practicas-o9me) | Codely | ⬜ Pendiente | `0%` | Pirámide de tests, *fakes/stubs/mocks*, *Object Mother* | — |
 | `B3-C6` | S13 | [Testing en Frontend](https://codely.com/cursos/testing-en-frontend-odo8) | Codely | ⬜ Pendiente | `0%` | — | — |
 | `B3-C7` | S13 | [Arquitectura Hexagonal en Frontend](https://codely.com/cursos/arquitectura-hexagonal-en-frontend-5159) | Codely | ⬜ Pendiente | `0%` | Desacoplar dominio de React para tests ultrarrápidos | — |
 | `B3-C8` | S14–S17 | [Next.js App Router (`423 lecc.`)](https://cursos.devtalles.com/courses/nextjs) | DevTalles | ⬜ Pendiente | `0 / 423` | *No usar Legacy PagesRouter* | — |
 | `B3-C9` | S14–S17 | [Web Performance (Core Web Vitals)](https://codely.com/cursos/web-performance-u0oh) | Codely | ⬜ Pendiente | `0%` | Optimización de carga y métricas reales | — |
+| `B3-C10` | S14–S17 | [Maquetando la web de Codely desde 0](https://codely.com/cursos/maquetando-la-web-de-codely) | Codely | ⏭️ Opcional | `0%` | Iconos SVG en *design system*, Storybook y tests a11y (`Jest Axe`) | — |
 
 ### Bloque 4 (Semanas 18–20 · `~60–70 h`) — Modelado de Datos y PostgreSQL de Producción
 
@@ -146,7 +148,7 @@ flowchart LR
 | Fecha | Área | Hallazgo / Laguna detectada | Origen | Estado |
 |---|---|---|---|---|
 | `2026-12-21` | Accesibilidad / ARIA | Vigilar el anti-patrón `role="slider"` en carruseles mostrado en Soy Dalto (`08:11:05`); usar roles ARIA válidos y HTML semántico nativo. | Auditoría previa | 🟡 Vigilar en Bloque 1 |
-| `2026-12-21` | HTML / Gráficos | El curso de Soy Dalto dedica `0` minutos a `<svg>` inline; practicar `<svg>` accesible (`aria-hidden` / `title`) en `T-B1-01` y reforzar con Shadcn/ui. | Auditoría previa | 🟡 Cubrir en `T-B1-01` |
+| `2026-12-21` | HTML / Gráficos | `<svg>` inline accesible (`aria-hidden="true"`, `focusable="false"`, `role="img"`, `<title>`) — cubierto en `B1-C1b`; validar en PRs de `T-B1-01` y `T-B1-02`. | Auditoría previa | 🟡 Validar en `T-B1-01` / `T-B1-02` |
 
 ---
 

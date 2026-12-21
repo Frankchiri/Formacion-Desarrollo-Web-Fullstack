@@ -61,8 +61,8 @@ Cada criterio debe quedar en **Cumple** para aprobar el PR:
 | ID | Título tentativo | Curso que la desbloquea | Carpeta prevista |
 |---|---|---|---|
 | `T-B1-02` | Layout Editorial + Dashboard Responsive con **CSS Grid, Subgrid, Container Queries y `clamp()`** | `B1-C1` (horas `14:00–24:01`) | `./practicas/b1-02-grid-dashboard/` |
-| `T-B1-03` | Migración y Sistema de Diseño en **Tailwind CSS + Tema Claro/Oscuro accesible (`oklch`)** | `B1-C3`, `B1-C4`, `B1-C5` | `./practicas/b1-03-tailwind-theme/` |
-| `T-B1-04` | Simulacro de **Git Profesional en Equipo** (ramas, conflicto real resuelto, `rebase`, `stash`, `revert` y PR) | `B1-C6` | `./practicas/b1-04-git-workflow/` |
+| `T-B1-03` | Migración y Sistema de Diseño en **Tailwind CSS + Tema Claro/Oscuro accesible (`oklch`)** | `B1-C3`, `B1-C4`, `B1-C5`, `B1-C6` | `./practicas/b1-03-tailwind-theme/` |
+| `T-B1-04` | Simulacro de **Git Profesional en Equipo** (ramas, conflicto real resuelto, `rebase`, `stash`, `revert` y PR) | `B1-C7` | `./practicas/b1-04-git-workflow/` |
 
 *(Las prácticas del Bloque 2 se generarán al completar `T-B1-04` para mantener este archivo ligero y enfocado).*
 
