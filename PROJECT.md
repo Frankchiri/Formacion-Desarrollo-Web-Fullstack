@@ -10,7 +10,7 @@ Transformar la dedicación constante de **`4 horas diarias` (`20–24 h/semana`)
 
 ## 2. Punto de Partida y Decisiones Estratégicas de la Sesión (21/12/2026)
 
-Antes de consolidar la [`./RUTA_MAESTRA_FULLSTACK.md`](./RUTA_MAESTRA_FULLSTACK.md), se auditaron con evidencia primaria cuatro alternativas reales:
+Antes de consolidar la ruta maestra (hoy unificada en [`./STATE.md`](./STATE.md); respaldo original inmutable en [`./artefactos/05_ruta_maestra_fullstack_final.md`](./artefactos/05_ruta_maestra_fullstack_final.md)), se auditaron con evidencia primaria cuatro alternativas reales:
 
 1. **EDteam (`https://ed.team`) — *Descartada como suscripción principal*:**
    - Se auditaron sus 324 cursos, 14 escuelas y 43 rutas ([`./artefactos/01_analisis_edteam_fullstack.md`](./artefactos/01_analisis_edteam_fullstack.md)).
@@ -49,3 +49,5 @@ Para garantizar empleabilidad real y evitar el *"Tutorial Hell"*, la ruta exige 
   - *Backend:* NestJS con Arquitectura Limpia/Hexagonal y principios DDD, PostgreSQL + Prisma/TypeORM con migraciones, Redis (caché y *rate-limiting*), procesamiento asíncrono con colas de tareas y documentación OpenAPI/Swagger.
   - *Seguridad:* Validación estricta en frontera (DTOs/`Zod`), hashing de contraseñas, autenticación mediante Cookies `HttpOnly` + `Secure` + `SameSite`, control de acceso basado en roles (RBAC) y `CORS`/headers endurecidos.
   - *Calidad, DevOps y Observabilidad:* Pirámide completa de tests (unitarios, integración de API y **Playwright E2E**) ejecutándose como barrera obligatoria en **GitHub Actions (CI/CD)**; despliegue multicontenedor con **Docker Compose** en un VPS Linux endurecido (`USER node`, `cap_drop`, loopback interno), proxy inverso **Caddy 2** con HTTPS automático y monitoreo de logs/métricas.
+
+> **Validación humana 1:1 (Asesor Senior):** Al cerrar cada uno de los **3 Proyectos Hito (Semanas 8, 17 y 32)**, agenda **1 o 2 sesiones en vivo** con un Senior/Tech Lead Full Stack hispanohablante exclusivamente para auditar tus Pull Requests en GitHub y realizar simulacros de entrevista técnica (opciones y enlaces en la Sección 2 de [`./STATE.md`](./STATE.md)).

@@ -7,11 +7,10 @@ Este repositorio funciona como **centro de mando curricular, memoria de decision
 ## 1. Secuencia de Arranque (Economía de Ventana de Contexto)
 
 1. Lee siempre primero [`./GEMINI.md`](./GEMINI.md) para ubicarte en el contexto general sin saturar tokens.
-2. En cualquier sesión diaria de estudio, tutoría o seguimiento, carga [`./STATE.md`](./STATE.md) y [`./TASK.md`](./TASK.md) (son compactos y representan el estado real vigente).
+2. En cualquier sesión diaria de estudio, tutoría o seguimiento, carga [`./STATE.md`](./STATE.md) y [`./TASK.md`](./TASK.md) (representan el estado real vigente; `STATE.md` integra también el mapa completo de 32 semanas y las URLs exactas de plataformas y cursos).
 3. Si la solicitud implica **recomendar contenido, diseñar ejercicios, explicar código o revisar entregas**, carga [`./RULES.md`](./RULES.md).
-4. Carga [`./RUTA_MAESTRA_FULLSTACK.md`](./RUTA_MAESTRA_FULLSTACK.md) únicamente cuando necesites **URLs exactas de cursos** o planificar el salto a un bloque/curso siguiente.
-5. Si la solicitud trata sobre **entregas/PRs en `./practicas/`**, carga [`./practicas/README.md`](./practicas/README.md); si trata sobre los **3 Proyectos Hito**, carga [`./PROJECT.md`](./PROJECT.md).
-6. **No leas `./artefactos/*.md` por defecto.** Consúltalos únicamente bajo demanda cuando el usuario pida evidencia histórica sobre EDteam, Soy Dalto, Lexpin o KeepCoding.
+4. Si la solicitud trata sobre **entregas/PRs en `./practicas/`**, carga [`./practicas/README.md`](./practicas/README.md); si trata sobre los **3 Proyectos Hito**, carga [`./PROJECT.md`](./PROJECT.md).
+5. **No leas `./artefactos/*.md` por defecto.** Consúltalos únicamente bajo demanda cuando el usuario pida evidencia histórica sobre EDteam, Soy Dalto, Lexpin o KeepCoding.
 
 ---
 
@@ -35,7 +34,7 @@ Este repositorio funciona como **centro de mando curricular, memoria de decision
 
 ### Rol C — Gestor de Estado (`STATE.md`) y Asignador de Prácticas (`TASK.md`)
 - Cada vez que el usuario reporte avance en un curso (minuto, lección o cierre) o complete una práctica/revisión Senior:
-  1. Actualiza [`./STATE.md`](./STATE.md) (**Única Fuente de Verdad**): posición actual, tabla de cursos, estado de suscripciones, radar de puntos débiles y bitácora breve. *(No dupliques estado vivo en `GEMINI.md` ni en `RUTA_MAESTRA_FULLSTACK.md`).*
+  1. Actualiza [`./STATE.md`](./STATE.md) (**Única Fuente de Verdad**): posición actual, tabla maestra de cursos/enlaces, estado de suscripciones, radar de puntos débiles y bitácora breve. *(No dupliques estado vivo ni URLs de cursos en `GEMINI.md` ni en otros archivos).*
   2. Actualiza [`./TASK.md`](./TASK.md): cambia el estado de la práctica (`En progreso` → `Pre-revisión IA` → `Revisión Senior` → `Aprobada`), archiva las prácticas aprobadas en la tabla de historial y **asigna *just-in-time* la siguiente práctica** del curso activo con su rúbrica compartida.
   3. Registra commits limpios en Git con formato convencional (`docs(state): ...`, `docs(task): ...`, `docs(review): ...`).
 

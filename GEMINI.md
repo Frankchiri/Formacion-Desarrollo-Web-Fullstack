@@ -30,9 +30,8 @@ Lee **únicamente** el fichero que corresponda a la tarea actual:
 
 | Nivel | Ruta relativa | Qué contiene | Cuándo cargarlo en contexto |
 |---:|---|---|---|
-| **1** | [`./STATE.md`](./STATE.md) | **Única Fuente de Verdad del progreso:** semana/curso actual, minuto/lección exacta, tabla de todos los cursos, suscripciones y radar de puntos débiles. | **Al iniciar cualquier sesión diaria** para saber dónde retomar o actualizar avance. |
+| **1** | [`./STATE.md`](./STATE.md) | **Única Fuente de Verdad (Ruta + Progreso):** cronograma de 32 semanas, URLs verificadas de plataformas y cursos (`1 curso = 1 fila`), minuto/lección exacta, suscripciones y radar de puntos débiles. | **Al iniciar cualquier sesión diaria** para consultar enlaces, saber dónde retomar o actualizar avance. |
 | **1** | [`./TASK.md`](./TASK.md) | **Prácticas activas asignadas *just-in-time***, requisitos, rúbricas compartidas (IA + Asesor Senior) e historial de entregas aprobadas. | Al asignar, trabajar o revisar prácticas de curso. |
-| **1** | [`./RUTA_MAESTRA_FULLSTACK.md`](./RUTA_MAESTRA_FULLSTACK.md) | **Catálogo maestro estable de 32 semanas** con las URLs exactas verificadas de plataformas y de cada curso. | Al necesitar abrir enlaces de cursos, planificar un bloque nuevo o consultar el temario completo. |
 | **1** | [`./RULES.md`](./RULES.md) | Reglas innegociables pedagógicas, técnicas (`TypeScript strict`, testing, seguridad), anti-*tutorial hell* y cursos prohibidos (`Legacy`). | Antes de recomendar recursos, revisar código o diseñar ejercicios/proyectos. |
 | **1** | [`./AGENTS.md`](./AGENTS.md) | Protocolo operativo del agente IA (Tutor Socrático, Tech Lead Pre-revisor de PRs y Gestor de `STATE.md`/`TASK.md`). | Al iniciar tutoría técnica, depuración, revisión de prácticas o actualización de estado. |
 | **2** | [`./practicas/README.md`](./practicas/README.md) | Convención de carpetas de `./practicas/`, flujo Git por ramas/Pull Requests y plantilla de `REVIEW.md` (IA + Senior). | Al crear, entregar o evaluar una práctica en `./practicas/`. |

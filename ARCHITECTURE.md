@@ -6,7 +6,7 @@
 
 Este repositorio (`C:\Users\Madelein\Proyectos\ruta-maestra-fullstack`) aplica dos principios clave:
 1. **Divulgación Progresiva (*Progressive Disclosure*):** separa el contexto fijo (*Nivel 0*), el estado operativo diario (*Nivel 1*: progreso, tareas y catálogo), las guías estructurales (*Nivel 2*) y la evidencia forense histórica (*Nivel 3*, inmutable), economizando ventana de contexto durante las 32 semanas.
-2. **Única Fuente de Verdad (*Single Source of Truth*):** el avance real de cursos, marcas de tiempo y puntos débiles vive exclusivamente en [`./STATE.md`](./STATE.md), las prácticas activas y rúbricas viven en [`./TASK.md`](./TASK.md), y [`./RUTA_MAESTRA_FULLSTACK.md`](./RUTA_MAESTRA_FULLSTACK.md) permanece estable como catálogo maestro de temario y URLs exactas.
+2. **Única Fuente de Verdad (*Single Source of Truth*):** la ruta maestra completa de 32 semanas (plataformas, bloques, URLs exactas, semanas, avances, timestamps y puntos débiles) vive exclusivamente en [`./STATE.md`](./STATE.md), y las prácticas activas con sus rúbricas viven en [`./TASK.md`](./TASK.md).
 
 ---
 
@@ -16,10 +16,10 @@ Este repositorio (`C:\Users\Madelein\Proyectos\ruta-maestra-fullstack`) aplica d
 C:\Users\Madelein\Proyectos\
 ├── ruta-maestra-fullstack\                        # [ESTE REPOSITORIO] Centro de mando, memoria y dojo de prácticas
 │   ├── .gitignore                                 # Excluye temporales de SO/editor, .env, node_modules, dist, .next, coverage
+│   ├── README.md                                  # Portada humana del repositorio con accesos rápidos
 │   ├── GEMINI.md                                  # [Nivel 0] Contexto fijo + índice ligero de rutas bajo demanda
-│   ├── STATE.md                                   # [Nivel 1] Única Fuente de Verdad: cursos, timestamps, suscripciones y puntos débiles
+│   ├── STATE.md                                   # [Nivel 1] Única Fuente de Verdad: ruta de 32 sem., URLs, avances, suscripciones y puntos débiles
 │   ├── TASK.md                                    # [Nivel 1] Prácticas activas (just-in-time), rúbricas compartidas e historial
-│   ├── RUTA_MAESTRA_FULLSTACK.md                  # [Nivel 1] Catálogo maestro estable de 32 semanas con URLs verificadas
 │   ├── RULES.md                                   # [Nivel 1] Reglas innegociables (100% video ES, anti-Legacy, código y estudio)
 │   ├── AGENTS.md                                  # [Nivel 1] Protocolo de actuación IA (Tutor, Pre-revisor PR, Gestor STATE/TASK)
 │   ├── PROJECT.md                                 # [Nivel 2] Objetivos detallados, decisiones estratégicas y specs de los 3 Hitos
@@ -50,13 +50,13 @@ C:\Users\Madelein\Proyectos\
 ```mermaid
 flowchart TD
     L0["Nivel 0 (Siempre): GEMINI.md"] --> L1A["Nivel 1 (Sesion diaria): STATE.md + TASK.md"]
-    L0 --> L1B["Nivel 1 (Catalogo / Reglas): RUTA_MAESTRA_FULLSTACK.md + RULES.md + AGENTS.md"]
+    L0 --> L1B["Nivel 1 (Reglas / Protocolo): RULES.md + AGENTS.md"]
     L0 --> L2["Nivel 2 (Practicas / Hitos / Mapa): practicas/README.md + PROJECT.md + ARCHITECTURE.md"]
     L0 -. "Solo si se consulta evidencia historica" .-> L3["Nivel 3 (Archivo inmutable): artefactos/01..05_*.md"]
 ```
 
 - **Nivel 0 (`GEMINI.md`):** Se carga automáticamente al abrir este directorio como *Workspace*. Es casi estático y consume pocos tokens.
-- **Nivel 1 (`STATE.md`, `TASK.md`, `RUTA_MAESTRA_FULLSTACK.md`, `RULES.md`, `AGENTS.md`):** Capa operativa diaria. En la mayoría de sesiones basta con leer `STATE.md` + `TASK.md` sin cargar el catálogo de 71 URLs ni las auditorías históricas.
+- **Nivel 1 (`STATE.md`, `TASK.md`, `RULES.md`, `AGENTS.md`):** Capa operativa diaria. En la mayoría de sesiones basta con leer `STATE.md` + `TASK.md` para tener tanto el progreso exacto como las URLs de cursos y la práctica activa.
 - **Nivel 2 (`practicas/README.md`, `PROJECT.md`, `ARCHITECTURE.md`):** Guías de diseño, plantillas de evaluación y arquitectura de proyectos.
 - **Nivel 3 (`artefactos/*.md`):** Archivos históricos inmutables (*read-only*). No deben editarse para conservar intacta la trazabilidad forense del 21/12/2026.
 
