@@ -9,7 +9,7 @@
 
 ## 1. Resumen Ejecutivo del Proyecto y Perfil del Usuario
 
-- **Objetivo central:** Formarse como **Desarrollador(a) Web Full Stack de alto nivel técnico** (ecosistema TypeScript, React, Next.js, PostgreSQL, Node.js, NestJS, Testing automatizado, Arquitectura Hexagonal/DDD, Docker, CI/CD e Ingeniería con Agentes de IA) en **32 semanas (~7,5 meses)**.
+- **Objetivo central:** Formarse como **Desarrollador(a) Web Full Stack de alto nivel técnico** (Lógica de Programación, Estructuras de Datos y Complejidad `Big O`, ecosistema TypeScript, React, Next.js, PostgreSQL, Node.js, NestJS, Testing automatizado, Arquitectura Hexagonal/DDD, Docker, CI/CD e Ingeniería con Agentes de IA) en **34 semanas (~8 meses)**.
 - **Preferencias innegociables del usuario:**
   1. **100% formación en video y en español** (pregrabado o en vivo). **Cero cursos basados en lectura.**
   2. **Prioridad absoluta en calidad, profundidad y completitud técnica** por encima del costo.
@@ -19,7 +19,9 @@
 - **Stack formativo acordado ("Sin Concesiones"):**
   - **Soy Dalto (`@soydalto`, Gratis):** *Solo* HTML/CSS 2024 y *Docker desde CERO* (nov. 2026 con Estudio 219). *(Trilogía JS 2020–2021 descartada).*
   - **JSCamp — Midudev (`jscamp.dev`, Gratis):** Práctica transversal Full Stack, DOM/XSS, `Zod`, seguridad defensiva en Node y **Playwright E2E**.
-  - **DevTalles PRO — Fernando Herrera (`cursos.devtalles.com`):** Columna vertebral práctica (Git, JS Moderno, TS Moderno, Tailwind, React TS, TanStack Query, Zustand, Shadcn/ui, Next.js, PostgreSQL, Node.js, NestJS, Microservicios, Testing y Clean Architecture — *excluyendo cursos `Legacy -`*).
+  - **DevTalles PRO — Fernando Herrera (`cursos.devtalles.com`):** Columna vertebral práctica (Lógica desde cero `Progra-101`, Git, JS Moderno, TS Moderno, Tailwind, React TS, TanStack Query, Zustand, Shadcn/ui, Next.js, PostgreSQL, Node.js, NestJS, Microservicios, Testing y Clean Architecture — *excluyendo cursos `Legacy -`*).
+  - **Commit Academy — BettaTech (`commitacademy.io`):** Base formal de Ciencias de la Computación en video (Lógica Booleana y diseño de algoritmos, Estructuras de Datos y Análisis de Algoritmos / Complejidad `Big O`).
+  - **MoureDev (`hello-javascript`, Gratis):** Gimnasio práctico de `~120` katas graduadas de lógica con funciones puras en Node.js ES6+ *(excluyendo su curso de lógica en Python)*.
   - **Codely Pro (`codely.com`):** Capa de ingeniería Mid/Senior (Arquitectura CSS/Tailwind, TS Avanzado, Testing Frontend, TDD, Arquitectura Hexagonal, DDD en TypeScript, Caché/Transacciones, GitHub Actions, Observabilidad y Agent Harnesses).
 
 ---
@@ -30,12 +32,12 @@ Lee **únicamente** el fichero que corresponda a la tarea actual:
 
 | Nivel | Ruta relativa | Qué contiene | Cuándo cargarlo en contexto |
 |---:|---|---|---|
-| **1** | [`./STATE.md`](./STATE.md) | **Única Fuente de Verdad (Ruta + Progreso):** cronograma de 32 semanas, URLs verificadas de plataformas y cursos (`1 curso = 1 fila`), minuto/lección exacta, suscripciones y radar de puntos débiles. | **Al iniciar cualquier sesión diaria** para consultar enlaces, saber dónde retomar o actualizar avance. |
+| **1** | [`./STATE.md`](./STATE.md) | **Única Fuente de Verdad (Ruta + Progreso):** cronograma de 34 semanas, URLs verificadas de plataformas y cursos (`1 curso = 1 fila`), minuto/lección exacta, suscripciones y radar de puntos débiles. | **Al iniciar cualquier sesión diaria** para consultar enlaces, saber dónde retomar o actualizar avance. |
 | **1** | [`./TASK.md`](./TASK.md) | **Prácticas activas asignadas *just-in-time***, requisitos, rúbricas compartidas (IA + Asesor Senior) e historial de entregas aprobadas. | Al asignar, trabajar o revisar prácticas de curso. |
 | **1** | [`./RULES.md`](./RULES.md) | Reglas innegociables pedagógicas, técnicas (`TypeScript strict`, testing, seguridad), anti-*tutorial hell* y cursos prohibidos (`Legacy`). | Antes de recomendar recursos, revisar código o diseñar ejercicios/proyectos. |
 | **1** | [`./AGENTS.md`](./AGENTS.md) | Protocolo operativo del agente IA (Tutor Socrático, Tech Lead Pre-revisor de PRs y Gestor de `STATE.md`/`TASK.md`). | Al iniciar tutoría técnica, depuración, revisión de prácticas o actualización de estado. |
 | **2** | [`./practicas/README.md`](./practicas/README.md) | Convención de carpetas de `./practicas/`, flujo Git por ramas/Pull Requests y plantilla de `REVIEW.md` (IA + Senior). | Al crear, entregar o evaluar una práctica en `./practicas/`. |
-| **2** | [`./PROJECT.md`](./PROJECT.md) | Objetivos detallados, síntesis de decisiones sobre plataformas y especificaciones técnicas de los **3 Proyectos Hito**. | Al planificar los Proyectos Hito (Semanas 8, 17 y 32) o revisar el porqué estratégico del plan. |
+| **2** | [`./PROJECT.md`](./PROJECT.md) | Objetivos detallados, síntesis de decisiones sobre plataformas y especificaciones técnicas de los **3 Proyectos Hito**. | Al planificar los Proyectos Hito (Semanas 10, 19 y 34) o revisar el porqué estratégico del plan. |
 | **2** | [`./ARCHITECTURE.md`](./ARCHITECTURE.md) | Mapa completo del repositorio, separación `./practicas/` vs. repos de Hitos, niveles de carga y flujo Git. | Al modificar la estructura del repositorio o vincular nuevos proyectos. |
 | **3** | [`./artefactos/01_analisis_edteam_fullstack.md`](./artefactos/01_analisis_edteam_fullstack.md) | Auditoría *verbatim* del catálogo completo de **EDteam** (324 cursos, 43 rutas, 89 huérfanos, precios y brechas). | **Solo** si el usuario pregunta detalles específicos sobre cursos o rutas de EDteam. |
 | **3** | [`./artefactos/02_analisis_soydalto_fullstack.md`](./artefactos/02_analisis_soydalto_fullstack.md) | Auditoría forense *verbatim* de la playlist de **Soy Dalto** (11 videos, `82h 48m`, transcripciones y bugs en GitHub) + curso Docker 2026. | **Solo** si el usuario consulta por qué se descartó un curso concreto de Soy Dalto. |

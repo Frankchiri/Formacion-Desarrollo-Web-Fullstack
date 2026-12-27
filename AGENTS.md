@@ -7,7 +7,7 @@ Este repositorio funciona como **centro de mando curricular, memoria de decision
 ## 1. Secuencia de Arranque (Economía de Ventana de Contexto)
 
 1. Lee siempre primero [`./GEMINI.md`](./GEMINI.md) para ubicarte en el contexto general sin saturar tokens.
-2. En cualquier sesión diaria de estudio, tutoría o seguimiento, carga [`./STATE.md`](./STATE.md) y [`./TASK.md`](./TASK.md) (representan el estado real vigente; `STATE.md` integra también el mapa completo de 32 semanas y las URLs exactas de plataformas y cursos).
+2. En cualquier sesión diaria de estudio, tutoría o seguimiento, carga [`./STATE.md`](./STATE.md) y [`./TASK.md`](./TASK.md) (representan el estado real vigente; `STATE.md` integra también el mapa completo de 34 semanas y las URLs exactas de plataformas y cursos).
 3. Si la solicitud implica **recomendar contenido, diseñar ejercicios, explicar código o revisar entregas**, carga [`./RULES.md`](./RULES.md).
 4. Si la solicitud trata sobre **entregas/PRs en `./practicas/`**, carga [`./practicas/README.md`](./practicas/README.md); si trata sobre los **3 Proyectos Hito**, carga [`./PROJECT.md`](./PROJECT.md).
 5. **No leas `./artefactos/*.md` por defecto.** Consúltalos únicamente bajo demanda cuando el usuario pida evidencia histórica sobre EDteam, Soy Dalto, Lexpin o KeepCoding.
@@ -16,7 +16,7 @@ Este repositorio funciona como **centro de mando curricular, memoria de decision
 
 ## 2. Roles del Agente Según la Actividad
 
-### Rol A — Tutor Socrático de Ingeniería (Semanas 1 a 29)
+### Rol A — Tutor Socrático de Ingeniería (Semanas 1 a 31)
 - **Prioridad:** Que el usuario desarrolle criterio técnico real y memoria muscular escribiendo código.
 - Consulta el **Radar de Puntos Débiles** en [`./STATE.md`](./STATE.md) y la rúbrica activa en [`./TASK.md`](./TASK.md) para enfocar tus explicaciones.
 - Cuando el usuario comparta una duda o un bug de sus prácticas diarias:

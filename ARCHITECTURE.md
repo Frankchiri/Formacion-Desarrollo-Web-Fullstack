@@ -5,8 +5,8 @@
 ## 1. Propósito Arquitectónico
 
 Este repositorio (`C:\Users\Madelein\Proyectos\ruta-maestra-fullstack`) aplica dos principios clave:
-1. **Divulgación Progresiva (*Progressive Disclosure*):** separa el contexto fijo (*Nivel 0*), el estado operativo diario (*Nivel 1*: progreso, tareas y catálogo), las guías estructurales (*Nivel 2*) y la evidencia forense histórica (*Nivel 3*, inmutable), economizando ventana de contexto durante las 32 semanas.
-2. **Única Fuente de Verdad (*Single Source of Truth*):** la ruta maestra completa de 32 semanas (plataformas, bloques, URLs exactas, semanas, avances, timestamps y puntos débiles) vive exclusivamente en [`./STATE.md`](./STATE.md), y las prácticas activas con sus rúbricas viven en [`./TASK.md`](./TASK.md).
+1. **Divulgación Progresiva (*Progressive Disclosure*):** separa el contexto fijo (*Nivel 0*), el estado operativo diario (*Nivel 1*: progreso, tareas y catálogo), las guías estructurales (*Nivel 2*) y la evidencia forense histórica (*Nivel 3*, inmutable), economizando ventana de contexto durante las 34 semanas.
+2. **Única Fuente de Verdad (*Single Source of Truth*):** la ruta maestra completa de 34 semanas (plataformas, bloques, URLs exactas, semanas, avances, timestamps y puntos débiles) vive exclusivamente en [`./STATE.md`](./STATE.md), y las prácticas activas con sus rúbricas viven en [`./TASK.md`](./TASK.md).
 
 ---
 
@@ -18,7 +18,7 @@ C:\Users\Madelein\Proyectos\
 │   ├── .gitignore                                 # Excluye temporales de SO/editor, .env, node_modules, dist, .next, coverage
 │   ├── README.md                                  # Portada humana del repositorio con accesos rápidos
 │   ├── GEMINI.md                                  # [Nivel 0] Contexto fijo + índice ligero de rutas bajo demanda
-│   ├── STATE.md                                   # [Nivel 1] Única Fuente de Verdad: ruta de 32 sem., URLs, avances, suscripciones y puntos débiles
+│   ├── STATE.md                                   # [Nivel 1] Única Fuente de Verdad: ruta de 34 sem., URLs, avances, suscripciones y puntos débiles
 │   ├── TASK.md                                    # [Nivel 1] Prácticas activas (just-in-time), rúbricas compartidas e historial
 │   ├── RULES.md                                   # [Nivel 1] Reglas innegociables (100% video ES, anti-Legacy, código y estudio)
 │   ├── AGENTS.md                                  # [Nivel 1] Protocolo de actuación IA (Tutor, Pre-revisor PR, Gestor STATE/TASK)
@@ -34,14 +34,14 @@ C:\Users\Madelein\Proyectos\
 │       ├── 04_auditoria_keepcoding_fullstack.md       # Artefacto separado: auditoría forense del PDF de KeepCoding (julio 2026)
 │       └── 05_ruta_maestra_fullstack_final.md         # Snapshot verbatim del artefacto final de la Ruta Maestra
 │
-├── hito-1-ts-web-app\                             # [Futuro - Semana 8] Repositorio Git independiente para Entregable Hito 1
-├── hito-2-nextjs-frontend-pro\                    # [Futuro - Semana 17] Repositorio Git independiente para Entregable Hito 2
-└── hito-3-saas-fullstack-produccion\              # [Futuro - Semana 32] Repositorio Git independiente para Proyecto Estrella
+├── hito-1-ts-web-app\                             # [Futuro - Semana 10] Repositorio Git independiente para Entregable Hito 1
+├── hito-2-nextjs-frontend-pro\                    # [Futuro - Semana 19] Repositorio Git independiente para Entregable Hito 2
+└── hito-3-saas-fullstack-produccion\              # [Futuro - Semana 34] Repositorio Git independiente para Proyecto Estrella
 ```
 
 > **Separación deliberada `./practicas/` vs. Repositorios de los 3 Hitos:**
 > - Las **prácticas curso a curso** viven dentro de `./practicas/` para compartir **un solo repositorio en GitHub** con la IA y el asesor senior y revisar cada entrega vía Pull Request.
-> - Los **3 Proyectos Hito de portafolio (Semanas 8, 17 y 32)** viven como **repositorios independientes hermanos** en `C:\Users\Madelein\Proyectos\` para mantener despliegues (Vercel/VPS), Docker Compose, GitHub Actions y tu portafolio público en GitHub completamente limpios y sin conflictos de repositorios anidados.
+> - Los **3 Proyectos Hito de portafolio (Semanas 10, 19 y 34)** viven como **repositorios independientes hermanos** en `C:\Users\Madelein\Proyectos\` para mantener despliegues (Vercel/VPS), Docker Compose, GitHub Actions y tu portafolio público en GitHub completamente limpios y sin conflictos de repositorios anidados.
 
 ---
 

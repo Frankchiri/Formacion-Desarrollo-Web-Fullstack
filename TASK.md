@@ -3,7 +3,7 @@
 > **Propósito de este archivo:** Operacionalizar la regla **`40% video / 60% código`** mediante prácticas incrementales asignadas *just-in-time* conforme avanzas en cada curso. Cada práctica define requisitos concretos y una **rúbrica técnica compartida** para que tanto la **IA (Pre-revisión Tech Lead)** como tu **Asesor Senior** evalúen sobre exactamente los mismos estándares.
 >
 > - **Dónde guardar las entregas de prácticas de curso:** en `./practicas/<id>-<slug>/` (ver guía y plantilla de evaluación en [`./practicas/README.md`](./practicas/README.md)).
-> - **Dónde guardar los 3 Proyectos Hito (Semanas 8, 17 y 32):** en repositorios Git independientes dentro de `C:\Users\Madelein\Proyectos\` (ver [`./PROJECT.md`](./PROJECT.md) y [`./ARCHITECTURE.md`](./ARCHITECTURE.md)).
+> - **Dónde guardar los 3 Proyectos Hito (Semanas 10, 19 y 34):** en repositorios Git independientes dentro de `C:\Users\Madelein\Proyectos\` (ver [`./PROJECT.md`](./PROJECT.md) y [`./ARCHITECTURE.md`](./ARCHITECTURE.md)).
 
 ---
 
