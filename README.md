@@ -1,12 +1,12 @@
-# Ruta Maestra Full Stack ("Sin Concesiones")
+# Ruta Maestra Full Stack + Python AI/Data Engineering ("Sin Concesiones")
 
-Plan de formación Full Stack **100% en video y en español** diseñado para **34 semanas** (`4 h/día` de lunes a viernes: `2 h` estudio activo + `2 h` práctica deliberada), combinando **DevTalles PRO**, **Codely Pro**, **Commit Academy (BettaTech)**, **JSCamp (Midudev)**, katas JS de **MoureDev** y 2 cursos seleccionados de **Soy Dalto**.
+Plan de formación Full Stack TypeScript + Ingeniería de Datos y Pipelines Agénticos en Python **100% en video y en español**, diseñado para **66 semanas (`~15,2 meses`)** con un ritmo calibrado de **`3 h/día` de lunes a viernes (`7:00 pm – 10:00 pm` = tope `15,0 h/semana`)** para visualización activa y ejercicios simultáneos en vivo, más **`+6 a 10 h/semana` aparte** para proyectos de software. Combina **DevTalles PRO**, **Codely Pro** (suscripción mensual desde Semana 4), **Commit Academy (BettaTech)**, **Techmind Academy**, **Udemy (Pack Datos/Pytest/CrewAI)**, **JSCamp (Midudev)**, katas de **MoureDev** y 2 cursos seleccionados de **Soy Dalto**.
 
 ## Accesos rápidos para estudiar hoy
 
-1. **[`STATE.md`](./STATE.md)** — **Tu guía única y control de avance:** ruta completa de 34 semanas, enlaces directos a cada plataforma y curso (`1 curso = 1 fila`), minuto/lección exacta para retomar, suscripciones y radar de puntos débiles.
+1. **[`STATE.md`](./STATE.md)** — **Tu guía única y control de avance:** ruta completa de 66 semanas, enlaces directos a cada plataforma y curso (`1 curso = 1 fila`), minuto/lección exacta para retomar, suscripciones y radar de puntos débiles.
 2. **[`TASK.md`](./TASK.md)** — **Tu práctica activa y rúbrica:** requisitos del ejercicio en curso y criterios compartidos de evaluación (IA + Asesor Senior).
-3. **[`PROJECT.md`](./PROJECT.md)** — **Tus 3 Proyectos Hito** (Semanas 10, 19 y 34): especificaciones técnicas y repositorios de portafolio independientes.
+3. **[`PROJECT.md`](./PROJECT.md)** — **Tus 4 Proyectos Hito** (Semanas 16, 29, 59 y 66): especificaciones técnicas y repositorios de portafolio independientes orientados a una *AI First Business Growth Agency*.
 4. **[`practicas/README.md`](./practicas/README.md)** — Guía de carpetas, flujo de ramas/Pull Requests y plantilla `REVIEW.md` para tus entregas.
 
 ## Documentos de referencia (no necesitas abrirlos cada día)

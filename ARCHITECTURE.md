@@ -5,8 +5,8 @@
 ## 1. Propósito Arquitectónico
 
 Este repositorio (`C:\Users\Madelein\Proyectos\ruta-maestra-fullstack`) aplica dos principios clave:
-1. **Divulgación Progresiva (*Progressive Disclosure*):** separa el contexto fijo (*Nivel 0*), el estado operativo diario (*Nivel 1*: progreso, tareas y catálogo), las guías estructurales (*Nivel 2*) y la evidencia forense histórica (*Nivel 3*, inmutable), economizando ventana de contexto durante las 34 semanas.
-2. **Única Fuente de Verdad (*Single Source of Truth*):** la ruta maestra completa de 34 semanas (plataformas, bloques, URLs exactas, semanas, avances, timestamps y puntos débiles) vive exclusivamente en [`./STATE.md`](./STATE.md), y las prácticas activas con sus rúbricas viven en [`./TASK.md`](./TASK.md).
+1. **Divulgación Progresiva (*Progressive Disclosure*):** separa el contexto fijo (*Nivel 0*), el estado operativo diario (*Nivel 1*: progreso, tareas y catálogo), las guías estructurales (*Nivel 2*) y la evidencia forense histórica (*Nivel 3*, inmutable), economizando ventana de contexto durante las 66 semanas.
+2. **Única Fuente de Verdad (*Single Source of Truth*):** la ruta maestra completa de 66 semanas (plataformas, bloques, URLs exactas, semanas, avances, timestamps y puntos débiles) vive exclusivamente en [`./STATE.md`](./STATE.md), y las prácticas activas con sus rúbricas viven en [`./TASK.md`](./TASK.md).
 
 ---
 
@@ -15,14 +15,14 @@ Este repositorio (`C:\Users\Madelein\Proyectos\ruta-maestra-fullstack`) aplica d
 ```text
 C:\Users\Madelein\Proyectos\
 ├── ruta-maestra-fullstack\                        # [ESTE REPOSITORIO] Centro de mando, memoria y dojo de prácticas
-│   ├── .gitignore                                 # Excluye temporales de SO/editor, .env, node_modules, dist, .next, coverage
+│   ├── .gitignore                                 # Excluye temporales de SO/editor, .env, node_modules, dist, .next, .venv, __pycache__, coverage
 │   ├── README.md                                  # Portada humana del repositorio con accesos rápidos
 │   ├── GEMINI.md                                  # [Nivel 0] Contexto fijo + índice ligero de rutas bajo demanda
-│   ├── STATE.md                                   # [Nivel 1] Única Fuente de Verdad: ruta de 34 sem., URLs, avances, suscripciones y puntos débiles
+│   ├── STATE.md                                   # [Nivel 1] Única Fuente de Verdad: ruta de 66 sem., URLs, avances, suscripciones y puntos débiles
 │   ├── TASK.md                                    # [Nivel 1] Prácticas activas (just-in-time), rúbricas compartidas e historial
-│   ├── RULES.md                                   # [Nivel 1] Reglas innegociables (100% video ES, anti-Legacy, código y estudio)
+│   ├── RULES.md                                   # [Nivel 1] Reglas innegociables (100% video ES, anti-Legacy/Anaconda, código TS/Python y estudio)
 │   ├── AGENTS.md                                  # [Nivel 1] Protocolo de actuación IA (Tutor, Pre-revisor PR, Gestor STATE/TASK)
-│   ├── PROJECT.md                                 # [Nivel 2] Objetivos detallados, decisiones estratégicas y specs de los 3 Hitos
+│   ├── PROJECT.md                                 # [Nivel 2] Objetivos detallados, decisiones estratégicas y specs de los 4 Hitos
 │   ├── ARCHITECTURE.md                            # [Nivel 2] Este documento: mapa estructural, niveles de carga y flujo Git
 │   ├── practicas\                                 # [Laboratorio evaluable] Entregas curso a curso para IA + Asesor Senior
 │   │   ├── README.md                              # Convención de carpetas, flujo de Pull Requests y plantilla de REVIEW.md
@@ -34,14 +34,15 @@ C:\Users\Madelein\Proyectos\
 │       ├── 04_auditoria_keepcoding_fullstack.md       # Artefacto separado: auditoría forense del PDF de KeepCoding (julio 2026)
 │       └── 05_ruta_maestra_fullstack_final.md         # Snapshot verbatim del artefacto final de la Ruta Maestra
 │
-├── hito-1-ts-web-app\                             # [Futuro - Semana 10] Repositorio Git independiente para Entregable Hito 1
-├── hito-2-nextjs-frontend-pro\                    # [Futuro - Semana 19] Repositorio Git independiente para Entregable Hito 2
-└── hito-3-saas-fullstack-produccion\              # [Futuro - Semana 34] Repositorio Git independiente para Proyecto Estrella
+├── hito-1-ts-web-app\                             # [Futuro - Semana 16] Repositorio Git independiente para Entregable Hito 1
+├── hito-2-nextjs-frontend-pro\                    # [Futuro - Semana 29] Repositorio Git independiente para Entregable Hito 2
+├── hito-3-python-ai-data-engine\                  # [Futuro - Semana 59] Repositorio Git independiente para Motor Python AI & Data B2B
+└── hito-4-saas-ai-growth-agency\                  # [Futuro - Semana 66] Repositorio Git independiente para SaaS Políglota Final
 ```
 
-> **Separación deliberada `./practicas/` vs. Repositorios de los 3 Hitos:**
+> **Separación deliberada `./practicas/` vs. Repositorios de los 4 Hitos:**
 > - Las **prácticas curso a curso** viven dentro de `./practicas/` para compartir **un solo repositorio en GitHub** con la IA y el asesor senior y revisar cada entrega vía Pull Request.
-> - Los **3 Proyectos Hito de portafolio (Semanas 10, 19 y 34)** viven como **repositorios independientes hermanos** en `C:\Users\Madelein\Proyectos\` para mantener despliegues (Vercel/VPS), Docker Compose, GitHub Actions y tu portafolio público en GitHub completamente limpios y sin conflictos de repositorios anidados.
+> - Los **4 Proyectos Hito de portafolio (Semanas 16, 29, 59 y 66)** viven como **repositorios independientes hermanos** en `C:\Users\Madelein\Proyectos\` para mantener despliegues (Vercel/VPS), Docker Compose, GitHub Actions y tu portafolio público en GitHub completamente limpios y sin conflictos de repositorios anidados.
 
 ---
 
@@ -71,4 +72,4 @@ flowchart TD
    - Desarrolla en `./practicas/b1-01-landing-conferencia/` y solicita **Pre-revisión IA** (se registra en `REVIEW.md`).
    - Sube la rama a GitHub y abre un **Pull Request** para tu **Asesor Senior**.
    - Al aprobarse y fusionarse a `main`, registra las conclusiones en `REVIEW.md`, actualiza puntos débiles en `STATE.md` y cierra la tarea en `TASK.md`.
-4. **Vinculación de Hitos:** Al crear los repositorios independientes de los Hitos 1, 2 y 3 en `C:\Users\Madelein\Proyectos\`, registra su ruta local y URL de GitHub/demo en [`./STATE.md`](./STATE.md).
+4. **Vinculación de Hitos:** Al crear los repositorios independientes de los Hitos 1, 2, 3 y 4 en `C:\Users\Madelein\Proyectos\`, registra su ruta local y URL de GitHub/demo en [`./STATE.md`](./STATE.md).

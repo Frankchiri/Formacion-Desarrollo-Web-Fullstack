@@ -4,8 +4,8 @@ Este directorio aloja todas las **prácticas progresivas y mini-proyectos de cad
 
 > [!IMPORTANT]
 > **Qué va aquí vs. qué va en un repositorio independiente:**
-> - **Aquí (`./practicas/`):** ejercicios guiados, katas, maquetaciones, retos de JS/TS, mini-apps de React/SQL/NestJS y prácticas asignadas por curso (`T-B1-01`, `T-B2-01`, etc.).
-> - **Fuera de aquí (repositorios hermanos en `C:\Users\Madelein\Proyectos\`):** los **3 Proyectos Hito de Portafolio** (`hito-1-...`, `hito-2-...`, `hito-3-...`), para mantener su despliegue, CI/CD y presentación pública en GitHub completamente limpios e independientes.
+> - **Aquí (`./practicas/`):** ejercicios guiados, katas, maquetaciones, retos de JS/TS, mini-apps de React/SQL/NestJS, pipelines de datos/APIs/agentes en Python (`Polars`, `FastAPI`, `LangGraph`, `MCP`) y prácticas asignadas por curso (`T-B1-01`, `T-B2-01`, `T-B6-01`, etc.) desarrolladas en tus horas de proyecto aparte (`+6 a 10 h/semana`).
+> - **Fuera de aquí (repositorios hermanos en `C:\Users\Madelein\Proyectos\`):** los **4 Proyectos Hito de Portafolio** (`hito-1-ts-web-app`, `hito-2-nextjs-frontend-pro`, `hito-3-python-ai-data-engine`, `hito-4-saas-ai-growth-agency`), para mantener su despliegue, CI/CD y presentación pública en GitHub completamente limpios e independientes.
 
 ---
 
@@ -26,8 +26,8 @@ practicas/
 ```
 
 **Reglas de higiene del repositorio:**
-- Nunca subas `node_modules/`, `dist/`, `.next/`, `coverage/` ni archivos `.env` con secretos (ya están bloqueados por [`../.gitignore`](../.gitignore)).
-- Incluye siempre un `README.md` breve dentro de la práctica con los pasos exactos para abrirla o ejecutarla (p. ej. *abrir `index.html` con Live Server* o `npm install && npm run dev`).
+- Nunca subas `node_modules/`, `dist/`, `.next/`, `.venv/`, `__pycache__/`, `.pytest_cache/`, `coverage/` ni archivos `.env` con secretos (ya están bloqueados por [`../.gitignore`](../.gitignore)).
+- Incluye siempre un `README.md` breve dentro de la práctica con los pasos exactos para abrirla o ejecutarla (p. ej. *abrir `index.html` con Live Server*, `pnpm install; pnpm run dev` o `uv sync; uv run pytest`).
 
 ---
 

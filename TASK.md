@@ -1,9 +1,9 @@
 # TASK.md — Asignación de Prácticas, Rúbricas y Evaluación (IA + Asesor Senior)
 
-> **Propósito de este archivo:** Operacionalizar la regla **`40% video / 60% código`** mediante prácticas incrementales asignadas *just-in-time* conforme avanzas en cada curso. Cada práctica define requisitos concretos y una **rúbrica técnica compartida** para que tanto la **IA (Pre-revisión Tech Lead)** como tu **Asesor Senior** evalúen sobre exactamente los mismos estándares.
+> **Propósito de este archivo:** Operacionalizar tus **horas de proyectos de software (`+6 a 10 h/semana`, adicionales y aparte de las `15 h/sem` Lun–Vie `7:00 pm – 10:00 pm` de visualización activa y ejercicios simultáneos en vivo)** mediante prácticas incrementales asignadas *just-in-time* conforme avanzas en cada curso. Cada práctica define requisitos concretos y una **rúbrica técnica compartida** para que tanto la **IA (Pre-revisión Tech Lead)** como tu **Asesor Senior** evalúen sobre exactamente los mismos estándares.
 >
 > - **Dónde guardar las entregas de prácticas de curso:** en `./practicas/<id>-<slug>/` (ver guía y plantilla de evaluación en [`./practicas/README.md`](./practicas/README.md)).
-> - **Dónde guardar los 3 Proyectos Hito (Semanas 10, 19 y 34):** en repositorios Git independientes dentro de `C:\Users\Madelein\Proyectos\` (ver [`./PROJECT.md`](./PROJECT.md) y [`./ARCHITECTURE.md`](./ARCHITECTURE.md)).
+> - **Dónde guardar los 4 Proyectos Hito (Semanas 16, 29, 59 y 66):** en repositorios Git independientes dentro de `C:\Users\Madelein\Proyectos\` (ver [`./PROJECT.md`](./PROJECT.md) y [`./ARCHITECTURE.md`](./ARCHITECTURE.md)).
 
 ---
 

@@ -27,8 +27,20 @@ out/
 
 # Reportes de pruebas y cobertura
 coverage/
+.coverage
+htmlcov/
 playwright-report/
 test-results/
+
+# Entornos y cachés de Python (para ./practicas/ Bloque 6)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
 
 # Logs de gestores de paquetes
 npm-debug.log*
