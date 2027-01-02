@@ -11,7 +11,7 @@
 
 - **Última actualización:** `2027-01-02`
 - **Bloque activo:** **Bloque 1 (Semanas 1–5)** — *Maquetación Avanzada, Arquitectura CSS/Tailwind y Git Profesional*
-- **Semana en curso:** `Semana 1 / 66`
+- **Semana en curso:** `Semana 1 / 66` *(Arranque formal del nuevo horario `3 h/día` Lun–Vie: **lunes `2027-01-04`**)*
 - **Curso en curso:** `B1-C1` — **Soy Dalto** · *Curso de HTML y CSS desde CERO (Completo)* (`ELSm-G201Ls`)
 - **Punto exacto del curso:** **`06:00:00 / 24:01:02`** (`25%`) — [Retomar en YouTube (hora 6)](https://www.youtube.com/watch?v=ELSm-G201Ls&t=21600s)
 - **Práctica activa asignada (horas de proyecto aparte):** `T-B1-01` (*Landing de Conferencia Técnica en HTML5 Semántico, Formularios Nativos, BEM y Flexbox*) → ver [`./TASK.md`](./TASK.md)
@@ -25,7 +25,7 @@ Activa cada suscripción o compra puntual únicamente en la semana indicada para
 
 | Plataforma / Servicio | Enlaces oficiales | Rol en tu formación | Estado actual / Costo | Notas / Acción pendiente |
 |---|---|---|---|---|
-| **Lexpin Online** *(Bootcamp mensual)* | — | Base inicial (Internet/HTTP + Bash) | 🟡 **Baja pendiente** *(Mes 1 pagado)* | Cancelar renovación antes del Mes 2. |
+| **Lexpin Online** *(Bootcamp mensual)* | — | Base inicial (Internet/HTTP + Bash) | ✅ **Cancelado** *(Mes 1 cerrado)* | Renovación cancelada el `2027-01-02`; sin cobros futuros. |
 | **Soy Dalto (`@soydalto`)** | [Canal YouTube](https://www.youtube.com/@soydalto) | Solo 2 cursos aprobados: *HTML/CSS (2024)* y *Docker (nov. 2026)* | ✅ **Activo** · Semana 1 (**Gratis · \$0**) | Prohibida su trilogía JS 2020–2021 y su curso Python 2023. |
 | **JSCamp — Midudev** | [Plataforma](https://www.jscamp.dev) · [Índice](https://www.jscamp.dev/#bootcamp-content) · [Repo](https://github.com/midudev/jscamp) | Refuerzo práctico (`305+ clases`): DOM/XSS, `Zod`, seguridad Node, Playwright E2E, CI/CD, IA | ✅ **Activo** · Semana 1 (**Gratis · \$0**) | Disponible desde Bloque 2. |
 | **DevTalles PRO** *(Fernando Herrera)* | [Plataforma](https://cursos.devtalles.com) · [PRO](https://cursos.devtalles.com/pages/devtalles-pro) | Columna vertebral Full Stack TS **y Python/IA** (Lógica `Progra-101`, Git, JS, TS, Tailwind, React, Next, SQL, Node, Nest, **Python**, **FastAPI**, **Python IA Aplicada**, **n8n+MCP**, **Patrones IA**, Docker, Clean Arch) | ⬜ **Activar Semana 4** (**\$198/año** o **\$18/mes**) | 1 año cubre `S4–S55` (incluye Python, FastAPI y Python IA sin sobrecosto) + 2 meses (`\$36`, reactivando en `S58–S66` ya que `S56–S57` son Techmind/Udemy). Ignorar siempre `Legacy -`. |
@@ -186,6 +186,7 @@ flowchart LR
 
 ## 5. Bitácora Breve de Avance
 
+- **`2027-01-02`:** Confirmada la baja definitiva de **Lexpin Online** (sin renovación al Mes 2) y fijado el arranque formal del nuevo cronograma de estudio (`3 h/día` Lun–Vie `7:00 pm – 10:00 pm`) para el **lunes `2027-01-04`**.
 - **`2027-01-02`:** Reestructuración integral aprobada del ritmo de estudio a **`3 h/día` de lunes a viernes (`7:00 pm – 10:00 pm` = `15 h/sem` máx.)** dedicadas a visualización activa y ejercicios en vivo, separando las horas de proyectos de software (`+6–10 h/sem` adicionales aparte); confirmación de suscripción **mensual de Codely Pro desde la Semana 4** para cursar todo el itinerario en orden cronológico; e incorporación del **Bloque 6 de Python 3.12+, Análisis de Datos (`Pandas`/`Polars`/`Scikit-Learn`), `FastAPI` y Pipelines Agénticos (`RAG/pgvector`, `LangGraph`, `CrewAI`, `MCP`, `n8n`)** + **Hito 3** específico para una *AI First Business Growth Agency* (ampliando a **4 Proyectos Hito**), recalibrando el plan maestro de **34 a 66 semanas** sin desbordar las `15 h/sem` de estudio nocturno.
 - **`2026-12-27`:** Incorporación de formación base y avanzada en **Lógica de Programación, Estructuras de Datos y Complejidad Algorítmica (`Big O`)** en el Bloque 2 (`B2-C0a` Lógica Booleana/Diagramas, `B2-C0b` DevTalles `Progra-101` Secc. 1–6 en Node/TS, `B2-C0c` Gimnasio de `~120` Katas JS ES6+ de MoureDev, `B2-C9` Estructuras de Datos y `B2-C10` Análisis de Algoritmos en Commit Academy de BettaTech), ampliando el cronograma maestro de **32 a 34 semanas** sin comprimir JavaScript ni TypeScript.
 - **`2026-12-21`:** Fusión de `RUTA_MAESTRA_FULLSTACK.md` en `STATE.md` como documento único de guía y control (`1 curso = 1 fila` con todos los enlaces, semanas y notas preservados) y creación de `README.md` raíz. Respaldo histórico original intacto en `artefactos/05_ruta_maestra_fullstack_final.md`.
